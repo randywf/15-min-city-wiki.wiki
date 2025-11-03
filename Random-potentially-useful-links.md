@@ -6,3 +6,6 @@
 * [Google Maps Places Documentation](https://developers.google.com/maps/documentation#places-documentation)
 * [Google Maps Aggregate Places API](https://developers.google.com/maps/documentation/places-aggregate/overview)
 * [Google Maps API Pricing (5000 free requests)](https://mapsplatform.google.com/pricing/#pricing-calculator)
+
+### Visualizations
+* [Bleeding heart](https://www.youtube.com/shorts/QO7nwhPnv28)
