@@ -4,3 +4,4 @@
 
 ### Places API
 * [Google Maps Places Documentation](https://developers.google.com/maps/documentation#places-documentation)
+* [Google Maps Aggregate Places API](https://developers.google.com/maps/documentation/places-aggregate/overview)
